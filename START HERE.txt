@@ -1,0 +1,26 @@
+SimsModHub - Sims 4 Mod Manager (version 1.1.0)
+================================================
+
+1. Put this folder somewhere permanent (for example Documents\SimsModHub).
+2. Double-click SimsModHub.exe. It finds your Sims 4 folder by itself.
+
+   If Windows says "Windows protected your PC": click "More info", then "Run anyway".
+   (The app isn't signed with a paid certificate, so Windows doesn't know it yet.)
+
+3. Drag mods, CC or mod packs (.zip/.rar/.7z/.package/.ts4script) onto the window,
+   or click "Install from link" and paste a download link.
+
+Handy places:
+- Problems (warning icon): broken, outdated or conflicting mods are marked red.
+- Toolbox (wrench icon): profiles, 50/50 problem finder, clean-up, undo, patch day,
+  health check, mod spreadsheet, sharing mod lists, and connecting your AI assistant.
+- Click a mod's picture to switch it on/off.
+
+Use it with an AI assistant (Claude, Cursor, VS Code...):
+  Toolbox > AI agents > Connect all, restart the AI app, then just ask it things like
+  "install the Sims 4 mods in my Downloads folder" or "my game broke after the patch".
+  Close the SimsModHub window while the assistant changes things.
+
+More: README.md (everything the app does) and AGENTS.md (for AI assistants).
+Your mods and settings are never inside this folder - they stay in your
+Sims 4 folder and in %APPDATA%\SimsModHub.
