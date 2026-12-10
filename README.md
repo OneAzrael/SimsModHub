@@ -1,4 +1,4 @@
-﻿# SimsModHub â€“ Sims 4 Mod Manager
+# SimsModHub â€“ Sims 4 Mod Manager
 
 **[Download SimsModHub 1.1.0](https://github.com/OneAzrael/SimsModHub/raw/main/download/SimsModHub-1.1.0.zip)** - unzip it and run SimsModHub.exe (see START HERE.txt). It updates itself after that.
 

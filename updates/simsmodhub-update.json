@@ -1,6 +1,6 @@
-﻿{
+{
     "version":  "1.1.0",
     "url":  "https://raw.githubusercontent.com/OneAzrael/SimsModHub/main/updates/SimsModHub.exe",
-    "sha256":  "23e2e8e4b66f577ff688c31a157b3069c33e7b2803343c57c078b27def7cc394",
+    "sha256":  "083f40da54588a181ccc6f369afb5b8fdceab1130638e70fe91f4700d52ab9db",
     "notes":  "First public release: install checks, conflicts, auto-updates, Toolbox and AI-agent support."
 }
